@@ -1,0 +1,128 @@
+POST http://localhost:3000/api/users
+Content-Type: application/json
+Accept: application/json
+
+{
+  "username" : "irfan",
+  "password" : "rahasia",
+  "name" : "Eko Kurniawan"
+}
+
+###
+POST http://localhost:3000/api/users/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "username" : "irfan",
+  "password" : "rahasia"
+}
+
+###
+GET http://localhost:3000/api/users/current
+Content-Type: application/json
+Accept: application/json
+Authorization: 226aeadc-0feb-476e-8d8d-f36dd3f200ae
+
+###
+PATCH http://localhost:3000/api/users/current
+Content-Type: application/json
+Accept: application/json
+Authorization: f2db37f3-045e-4523-bbb1-5d57a1fc5a5c
+
+{
+  "name" : "Irfan Nur Rasyid"
+}
+
+###
+
+DELETE http://localhost:3000/api/users/logout
+Content-Type: application/json
+Accept: application/json
+Authorization: f2db37f3-045e-4523-bbb1-5d57a1fc5a5c
+
+###
+POST http://localhost:3000/api/folders
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+{
+  "title" : "hasil uji coba di http 4"
+}
+
+###
+
+GET http://localhost:3000/api/folders
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+###
+GET http://localhost:3000/api/folders/18
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+###
+
+PUT http://localhost:3000/api/folders/21
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+{
+  "title" : "test"
+}
+
+###
+DELETE http://localhost:3000/api/folders/22
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+
+### create page
+
+POST http://localhost:3000/api/folders/21/pages
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+{
+  "title": "ini adalah judul di page 5",
+  "description": "ini adalah is content"
+}
+
+### list page
+
+GET http://localhost:3000/api/folders/21/pages
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+### get page
+GET http://localhost:3000/api/folders/21/pages/10
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+
+### update
+
+PUT  http://localhost:3000/api/folders/21/pages/10
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
+
+{
+  "title": "ini adalah judul di page diperbarui",
+  "description": "ini adalah is content baru"
+}
+
+### remove
+
+DELETE http://localhost:3000/api/folders/21/pages/10
+Content-Type: application/json
+Accept: application/json
+Authorization: 4a416941-b85a-4565-af82-167f7a2ee2c6
